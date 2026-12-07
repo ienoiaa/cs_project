@@ -1,0 +1,185 @@
+{
+  "model_name": "Extra Trees",
+  "best_params": {
+    "n_estimators": 500,
+    "min_samples_split": 6,
+    "min_samples_leaf": 1,
+    "max_features": "log2",
+    "max_depth": 40,
+    "class_weight": "balanced"
+  },
+  "cv_macro_f1": 0.6144537171592603,
+  "test_metrics": {
+    "accuracy": 0.6103404791929382,
+    "precision_macro": 0.6044792698851866,
+    "recall_macro": 0.6133470019875978,
+    "f1_macro": 0.6082483311809778,
+    "f1_weighted": 0.6091666277880079,
+    "roc_auc_macro": 0.7713975775871086
+  },
+  "per_class": {
+    "Low": {
+      "precision": 0.6482758620689655,
+      "recall": 0.6962962962962963,
+      "f1-score": 0.6714285714285714,
+      "support": 270
+    },
+    "Medium": {
+      "precision": 0.6012084592145015,
+      "recall": 0.5558659217877095,
+      "f1-score": 0.5776487663280117,
+      "support": 358
+    },
+    "High": {
+      "precision": 0.563953488372093,
+      "recall": 0.5878787878787879,
+      "f1-score": 0.5756676557863502,
+      "support": 165
+    }
+  },
+  "confusion_matrix": [
+    [
+      188,
+      71,
+      11
+    ],
+    [
+      95,
+      199,
+      64
+    ],
+    [
+      7,
+      61,
+      97
+    ]
+  ],
+  "train_medians": {
+    "fixed_acidity": 6.8,
+    "volatile_acidity": 0.26,
+    "citric_acid": 0.32,
+    "residual_sugar": 4.7,
+    "chlorides": 0.042,
+    "free_sulfur_dioxide": 33.0,
+    "total_sulfur_dioxide": 133.0,
+    "density": 0.99349,
+    "ph": 3.18,
+    "sulphates": 0.47,
+    "alcohol": 10.4
+  },
+  "feature_importance": {
+    "alcohol": 0.12520100853154845,
+    "total_sulfur_dioxide": 0.056516608486220164,
+    "free_sulfur_dioxide": 0.05407247986365241,
+    "residual_sugar": 0.043391329276023884,
+    "volatile_acidity": 0.04102978611555099,
+    "density": 0.02958590768330905,
+    "ph": 0.024796082557448088,
+    "chlorides": 0.016447746172144062,
+    "citric_acid": 0.015702139599625905,
+    "sulphates": 0.011592461579462691,
+    "fixed_acidity": 0.009711884918062763
+  },
+  "comparison_cv": [
+    {
+      "Model": "Random Forest",
+      "CV Accuracy": 0.6114,
+      "CV Macro F1": 0.6105,
+      "CV Macro ROC-AUC": 0.7892
+    },
+    {
+      "Model": "XGBoost",
+      "CV Accuracy": 0.6121,
+      "CV Macro F1": 0.6101,
+      "CV Macro ROC-AUC": 0.785
+    },
+    {
+      "Model": "Extra Trees",
+      "CV Accuracy": 0.6222,
+      "CV Macro F1": 0.6045,
+      "CV Macro ROC-AUC": 0.791
+    },
+    {
+      "Model": "Stacking (hybrid)",
+      "CV Accuracy": 0.5963,
+      "CV Macro F1": 0.5991,
+      "CV Macro ROC-AUC": 0.7938
+    },
+    {
+      "Model": "Hist Gradient Boosting",
+      "CV Accuracy": 0.5934,
+      "CV Macro F1": 0.5873,
+      "CV Macro ROC-AUC": 0.775
+    },
+    {
+      "Model": "k-Nearest Neighbors",
+      "CV Accuracy": 0.6001,
+      "CV Macro F1": 0.5814,
+      "CV Macro ROC-AUC": 0.7655
+    },
+    {
+      "Model": "SVM (RBF)",
+      "CV Accuracy": 0.5739,
+      "CV Macro F1": 0.5733,
+      "CV Macro ROC-AUC": 0.7788
+    },
+    {
+      "Model": "Logistic Regression (baseline)",
+      "CV Accuracy": 0.5477,
+      "CV Macro F1": 0.5466,
+      "CV Macro ROC-AUC": 0.7566
+    },
+    {
+      "Model": "Decision Tree (baseline)",
+      "CV Accuracy": 0.5076,
+      "CV Macro F1": 0.4955,
+      "CV Macro ROC-AUC": 0.616
+    }
+  ],
+  "comparison_test": [
+    {
+      "Model": "Extra Trees",
+      "accuracy": 0.6103,
+      "precision_macro": 0.6045,
+      "recall_macro": 0.6133,
+      "f1_macro": 0.6082,
+      "f1_weighted": 0.6092,
+      "roc_auc_macro": 0.7714
+    },
+    {
+      "Model": "Random Forest",
+      "accuracy": 0.604,
+      "precision_macro": 0.6057,
+      "recall_macro": 0.5899,
+      "f1_macro": 0.5964,
+      "f1_weighted": 0.6032,
+      "roc_auc_macro": 0.7666
+    },
+    {
+      "Model": "XGBoost",
+      "accuracy": 0.5687,
+      "precision_macro": 0.5611,
+      "recall_macro": 0.5867,
+      "f1_macro": 0.5698,
+      "f1_weighted": 0.565,
+      "roc_auc_macro": 0.7639
+    },
+    {
+      "Model": "Logistic Regression (baseline)",
+      "accuracy": 0.5334,
+      "precision_macro": 0.5289,
+      "recall_macro": 0.5744,
+      "f1_macro": 0.5321,
+      "f1_weighted": 0.5179,
+      "roc_auc_macro": 0.7424
+    }
+  ],
+  "n_train": 3168,
+  "n_test": 793,
+  "class_names": [
+    "Low",
+    "Medium",
+    "High"
+  ],
+  "tier_rule": "Low: quality <= 5, Medium: quality = 6, High: quality >= 7"
+}
